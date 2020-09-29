@@ -6,7 +6,6 @@ Please run this in local:\
 `bundle exec cap [ENV] sidekiq:install`\
 Edit sidekiq restart shell script:\
 path `/home/apps/.config/systemd/user/sidekiq.service`\
-
 Start new service with:\
 `systemctl --user enable sidekiq-production`\
 `systemctl --user start sidekiq-production`\
